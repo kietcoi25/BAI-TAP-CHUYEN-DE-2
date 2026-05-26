@@ -1,0 +1,68 @@
+import '../models/food.dart';
+
+List<Food> sampleFoods = [
+  Food(
+    id: 'f1',
+    name: 'Phở Bò Hà Nội',
+    description: 'Phở bò truyền thống với nước dùng xương hầm đậm đà, thịt bò mềm mọng nước, ăn kèm hành lá và rau thơm.',
+    price: 65000,
+    imageUrl: 'assets/images/1.jpeg',
+    category: 'Món chính',
+  ),
+  Food(
+    id: 'f2',
+    name: 'Bánh Mì Thịt Nướng',
+    description: 'Bánh mì vỏ ngoài giòn rụm, kẹp thịt nướng than hoa thơm lừng, thêm pate béo ngậy và chút đồ chua giải ngán.',
+    price: 35000,
+    imageUrl: 'assets/images/2.jpg',
+    category: 'Ăn vặt',
+  ),
+  Food(
+    id: 'f3',
+    name: 'Gỏi Cuốn Tôm Thịt',
+    description: 'Cuốn tươi mát với tôm luộc đỏ au, thịt ba chỉ béo mềm, bún tươi và rau sống, chấm cùng tương đen đậu phộng.',
+    price: 45000,
+    imageUrl: 'assets/images/3.jpg',
+    category: 'Khai vị',
+  ),
+  Food(
+    id: 'f4',
+    name: 'Bún Chả Hà Nội',
+    description: 'Bún tươi êm ái ăn kèm chả viên và chả miếng nướng xém cạnh, thả trong bát nước mắm chua ngọt tinh tế.',
+    price: 55000,
+    imageUrl: 'assets/images/4.jpg',
+    category: 'Món chính',
+  ),
+  Food(
+    id: 'f5',
+    name: 'Bánh Xèo Miền Tây',
+    description: 'Bánh xèo vàng ươm vỏ mỏng giòn tan, nhân tôm thịt và giá đỗ, cuộn cùng bánh tráng và rau cải xanh tươi mát.',
+    price: 40000,
+    imageUrl: 'assets/images/5.jpg',
+    category: 'Món chính',
+  ),
+  Food(
+    id: 'f6',
+    name: 'Cơm Tấm Sài Gòn',
+    description: 'Cơm tấm dẻo thơm rưới mỡ hành, ăn cùng sườn nướng mật ong đậm vị, bì thính, chả trứng và đồ chua.',
+    price: 60000,
+    imageUrl: 'assets/images/6.jpg',
+    category: 'Món chính',
+  ),
+  Food(
+    id: 'f7',
+    name: 'Bún Bò Huế',
+    description: 'Bún sợi to dai ngon mang hương vị cay nồng đặc trưng, nước dùng thơm mùi mắm ruốc, kèm thịt bò và giò heo.',
+    price: 58000,
+    imageUrl: 'assets/images/7.jpg',
+    category: 'Món chính',
+  ),
+  Food(
+    id: 'f8',
+    name: 'Chè Thái Sài Gòn',
+    description: 'Ly chè thập cẩm mát lạnh ngọt thanh với đủ loại thạch dai giòn, trái cây tươi, sầu riêng thơm lừng và nước cốt dừa béo ngậy.',
+    price: 25000,
+    imageUrl: 'assets/images/8.jpeg',
+    category: 'Tráng miệng',
+  ),
+];

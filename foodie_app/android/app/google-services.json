@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394797439195",
+    "project_id": "foodie-app-603a3",
+    "storage_bucket": "foodie-app-603a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394797439195:android:45255533962803d4db14fe",
+        "android_client_info": {
+          "package_name": "com.monngonvn.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ2ldMK1O2w2K5JhDpRyNHpMu4ur0wVGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
